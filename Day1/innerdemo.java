@@ -1,3 +1,6 @@
+package Day1;
+
+
 class A
 {
     public void display()

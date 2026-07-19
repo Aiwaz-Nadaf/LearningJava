@@ -1,4 +1,4 @@
-package Day1java;
+package Day1;
 
 abstract class car{
     public abstract void drive();
